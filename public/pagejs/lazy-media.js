@@ -2,13 +2,6 @@ const initLazyMedia = () => {
   const videos = Array.from(document.querySelectorAll('video[data-autoplay-on-visible]'));
   if (!videos.length) return;
 
-  // Ensure videos are loaded properly after View Transitions.
-  // Dynamically added videos with preload="none" sometimes fail to play.
-  videos.forEach((video) => {
-    if (video.readyState === 0) {
-      video.load();
-    }
-  });
 
   if (!('IntersectionObserver' in window)) {
     videos.forEach((video) => video.play().catch(() => {}));
@@ -32,4 +25,8 @@ const initLazyMedia = () => {
   videos.forEach((video) => observer.observe(video));
 };
 
-document.addEventListener('DOMContentLoaded', initLazyMedia);
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initLazyMedia);
+} else {
+  initLazyMedia();
+}
