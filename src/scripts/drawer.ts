@@ -140,8 +140,6 @@ function initAll(): void {
     .forEach(initDrawer);
 }
 
-document.addEventListener('DOMContentLoaded', initAll);
-
 if (document.readyState !== 'loading') {
   initAll();
 } else {
