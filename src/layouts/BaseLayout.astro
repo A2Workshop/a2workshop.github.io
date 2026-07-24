@@ -23,6 +23,7 @@ interface Props {
   locale?: Locale;
   localeBasePath?: string;
   autoDetectLocale?: boolean;
+  viewTransitions?: boolean;
 }
 
 const {
@@ -40,6 +41,7 @@ const {
   locale: rawLocale = 'es',
   localeBasePath,
   autoDetectLocale = false,
+  viewTransitions = true,
 } = Astro.props;
 
 const locale = normalizeLocale(rawLocale);
@@ -56,7 +58,7 @@ const englishUrl = new URL(buildLocalizedPath(basePath, 'en'), Astro.site).href;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
-    <ClientRouter />
+    {viewTransitions && <ClientRouter />}
     <link rel="icon" href="/assets/img/A2/favicon.ico" />
     <meta name="theme-color" content={themeColor} />
     <link rel="canonical" href={canonicalUrl} />
