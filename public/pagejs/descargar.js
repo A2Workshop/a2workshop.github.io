@@ -256,7 +256,7 @@
     document.querySelectorAll('.collapsible.is-open').forEach(setCollapseHeight);
   }
 
-  document.addEventListener('astro:page-load', function () {
+  document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.collapsible').forEach(setCollapseHeight);
     openDefaultExtrasAccordions();
     document.querySelectorAll('.image-comparator').forEach(initComparator);

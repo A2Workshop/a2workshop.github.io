@@ -47,7 +47,7 @@ const handleScroll = () => {
 };
 window.addEventListener('scroll', handleScroll);
 
-document.addEventListener('astro:page-load', () => {
+document.addEventListener('DOMContentLoaded', () => {
   const comparators = Array.from(document.querySelectorAll<HTMLElement>('.image-comparator'))
     .filter((comparator) => !comparator.closest('[data-sc-clone]'));
   comparators.forEach(initComparator);

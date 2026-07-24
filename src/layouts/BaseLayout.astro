@@ -150,7 +150,7 @@ const englishUrl = new URL(buildLocalizedPath(basePath, 'en'), Astro.site).href;
         }, 150);
       }, { passive: true });
 
-      document.addEventListener('astro:page-load', () => {
+      document.addEventListener('DOMContentLoaded', () => {
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         if (reduceMotion) return;
 

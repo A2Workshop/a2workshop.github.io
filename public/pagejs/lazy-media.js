@@ -32,4 +32,4 @@ const initLazyMedia = () => {
   videos.forEach((video) => observer.observe(video));
 };
 
-document.addEventListener('astro:page-load', initLazyMedia);
+document.addEventListener('DOMContentLoaded', initLazyMedia);

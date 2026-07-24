@@ -21,7 +21,7 @@ const fallback = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
 </button>
 
 <script>
-  document.addEventListener('astro:page-load', () => {
+  document.addEventListener('DOMContentLoaded', () => {
     const thumbnails = document.querySelectorAll<HTMLImageElement>('img[data-youtube-thumbnail][data-src]');
     const loadThumbnail = (thumbnail: HTMLImageElement) => {
       const src = thumbnail.dataset.src;

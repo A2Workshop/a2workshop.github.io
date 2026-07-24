@@ -140,7 +140,7 @@ function initAll(): void {
     .forEach(initDrawer);
 }
 
-document.addEventListener('astro:page-load', initAll);
+document.addEventListener('DOMContentLoaded', initAll);
 
 if (document.readyState !== 'loading') {
   initAll();

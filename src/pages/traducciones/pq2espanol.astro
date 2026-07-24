@@ -186,7 +186,7 @@ const mobileMenuText: Record<string, { es: string; en: string }> = {
     import '../../scripts/pq2-page.ts';
   </script>
   <script is:inline>
-    document.addEventListener('astro:page-load', () => {
+    document.addEventListener('DOMContentLoaded', () => {
       const video = document.querySelector('iframe[data-background-video]');
       if (video) {
         const loadVideo = () => {
@@ -244,7 +244,7 @@ const mobileMenuText: Record<string, { es: string; en: string }> = {
         }
       });
 
-      document.addEventListener('astro:page-load', () => {
+      document.addEventListener('DOMContentLoaded', () => {
         const dropdown = document.querySelector('.pq2-dropdown');
         dropdown?.addEventListener('toggle', () => {
           document.body.classList.toggle('nav-menu-open', dropdown.open);

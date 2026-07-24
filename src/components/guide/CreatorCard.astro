@@ -25,7 +25,7 @@ const external = !!creator.buttonHref && /^https?:\/\//.test(creator.buttonHref)
 </div>
 
 <script>
-  document.addEventListener('astro:page-load', () => {
+  document.addEventListener('DOMContentLoaded', () => {
     const avatars = document.querySelectorAll<HTMLImageElement>('img[data-creator-avatar][data-src]');
 
     const loadAvatar = (avatar: HTMLImageElement) => {

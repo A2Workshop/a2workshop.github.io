@@ -45,7 +45,7 @@ const contactEnText = boldContacto ? undefined : englishCopy.nav.contact;
       {showLogo && (
         <div class="nav-brand">
           <a href={homeHref}>
-            <picture transition:persist={`navbar-logo-${fullLogoSrc}`}>
+            <picture>
               <source media="(max-width: 990px)" srcset={mobileLogoSrc} />
               <img src={fullLogoSrc} alt="A2WORKSHOP" class="logo_nav" width="7055" height="1381" />
             </picture>
@@ -82,7 +82,7 @@ const contactEnText = boldContacto ? undefined : englishCopy.nav.contact;
 </div>
 
 <script>
-  document.addEventListener('astro:page-load', () => {
+  document.addEventListener('DOMContentLoaded', () => {
     const content = document.querySelector('.megamenu-content');
     const trigger = document.querySelector('.megamenu > a');
     const closeBtn = document.querySelector('.close-btn');

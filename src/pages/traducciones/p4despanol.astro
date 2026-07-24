@@ -304,7 +304,7 @@ const desktopSlides = [
   </style>
 
   <script is:inline>
-    document.addEventListener('astro:page-load', () => {
+    document.addEventListener('DOMContentLoaded', () => {
       // Ensure the YouTube iframe autoplays after view transitions without flashing controls
       const iframe = document.querySelector('.video-wrapper iframe');
       if (iframe && iframe.contentWindow) {

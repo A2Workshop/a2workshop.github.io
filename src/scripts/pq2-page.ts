@@ -77,4 +77,4 @@ const initPage = () => {
   initImageModal();
 };
 
-document.addEventListener('astro:page-load', initPage);
+document.addEventListener('DOMContentLoaded', initPage);

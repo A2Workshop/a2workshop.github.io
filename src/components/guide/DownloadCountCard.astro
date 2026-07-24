@@ -84,7 +84,7 @@ const { data } = Astro.props;
     }
   }
 
-  document.addEventListener('astro:page-load', () => {
+  document.addEventListener('DOMContentLoaded', () => {
     const counters = document.querySelectorAll<HTMLElement>('[data-mediafire-download-count]');
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
