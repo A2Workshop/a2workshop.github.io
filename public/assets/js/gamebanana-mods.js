@@ -25,7 +25,7 @@ const a2WorkshopParticipants = {
   },
   atuburapaler: {
     name: 'atuburapaler',
-    avatar: 'assets/img/Profile/atuburapaler.jpg'
+    avatar: 'assets/img/Profile/atuburapaler.webp'
   }
 };
 

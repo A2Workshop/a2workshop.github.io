@@ -64,7 +64,7 @@ export const guides = {
       steamUrl: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3476068089',
     },
     creators: [
-      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.jpg' },
+      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.webp' },
       { name: 'Artur16211', img: '/assets/img/Profile/Artur16211.webp', buttonLabel: 'Contacto', buttonHref: CONTACT },
     ],
     indice: [
@@ -106,7 +106,7 @@ export const guides = {
       steamUrl: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3478642806',
     },
     creators: [
-      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.jpg' },
+      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.webp' },
       { name: 'Artur16211', img: '/assets/img/Profile/Artur16211.webp', buttonLabel: 'Contacto', buttonHref: CONTACT },
     ],
     indice: [
@@ -142,7 +142,7 @@ export const guides = {
     },
     creators: [
       { name: 'Namish9741', img: '/assets/img/Profile/Namish9741.webp', buttonLabel: 'Perfil de Steam', buttonHref: 'https://steamcommunity.com/profiles/76561199112392013' },
-      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.jpg' },
+      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.webp' },
       { name: 'Artur16211', img: '/assets/img/Profile/Artur16211.webp', buttonLabel: 'Contacto', buttonHref: CONTACT },
     ],
     indice: [
@@ -181,7 +181,7 @@ export const guides = {
     },
     creators: [
       { name: 'Namish9741', img: '/assets/img/Profile/Namish9741.webp', buttonLabel: 'Perfil de Steam', buttonHref: 'https://steamcommunity.com/profiles/76561199112392013' },
-      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.jpg' },
+      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.webp' },
       { name: 'Artur16211', img: '/assets/img/Profile/Artur16211.webp', buttonLabel: 'Contacto', buttonHref: CONTACT },
     ],
     indice: [
@@ -220,7 +220,7 @@ export const guides = {
     },
     creators: [
       { name: 'Artur16211', img: '/assets/img/Profile/Artur16211.webp', buttonLabel: 'Contacto', buttonHref: CONTACT },
-      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.jpg' },
+      { name: 'atuburapaler', img: '/assets/img/Profile/atuburapaler.webp' },
     ],
     indice: [
       { href: '#item-1', label: 'Introducción' },
